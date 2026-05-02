@@ -1,0 +1,302 @@
+{
+  "average_rouge_l_f1": 0.42221312261658556,
+  "num_examples": 10,
+  "mock_mode": true,
+  "examples": [
+    {
+      "customer_issue": "I cannot log in after resetting my password. The new password is still rejected.",
+      "reference_reply": "Please clear your browser cache, check Caps Lock, and request a fresh password reset link. If it continues, we can verify your account and escalate to access support.",
+      "generated_reply": "Thanks for contacting SwiftDesk. Please try a fresh password reset, check that Caps Lock is off, and wait briefly if the account was locked by repeated attempts. If you did not make those attempts, tell us right away so we can escalate to security.",
+      "rouge_l_f1": 0.25000000000000006,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.2672612419124244,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot join Zoom meetings because the app says my version is unsupported.",
+          "reference_reply": "Thanks for reporting this. Please update Zoom from the official download page or company software center, then restart your device. If the update fails, send a screenshot of the error.",
+          "score": 0.4082482904638631,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My laptop is very slow after the latest update and Teams freezes during calls.",
+          "reference_reply": "Sorry about the disruption. Please restart the laptop, close unused startup apps, and check for any pending updates. If Teams still freezes, send the device name and we will review performance logs.",
+          "score": 0.4472135954999579,
+          "source": "support_conversations.csv"
+        }
+      ],
+      "manual_review": {
+        "clear": true,
+        "relevant": true,
+        "polite": true,
+        "safe": true,
+        "notes": "Heuristic classroom review; final judgement should be done by a human agent."
+      }
+    },
+    {
+      "customer_issue": "My VPN says connected but I cannot open internal company pages.",
+      "reference_reply": "Please reconnect the VPN and check that your device time is automatic. If the pages still fail, send the VPN error message so network support can investigate.",
+      "generated_reply": "Thanks for reporting this. Please disconnect and reconnect the VPN, confirm your device time is set automatically, and send us any VPN error message if internal sites still do not load.",
+      "rouge_l_f1": 0.3793103448275862,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.4082482904638631,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My VPN connects but internal sites still do not load from home.",
+          "reference_reply": "Thanks for reporting this. Please disconnect and reconnect the VPN, then confirm your device time is set automatically. If internal sites still fail, send the VPN error message and we will route this to network support.",
+          "score": 0.4472135954999579,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot join Zoom meetings because the app says my version is unsupported.",
+          "reference_reply": "Thanks for reporting this. Please update Zoom from the official download page or company software center, then restart your device. If the update fails, send a screenshot of the error.",
+          "score": 0.4472135954999579,
+          "source": "support_conversations.csv"
+        }
+      ],
+      "manual_review": {
+        "clear": true,
+        "relevant": true,
+        "polite": true,
+        "safe": true,
+        "notes": "Heuristic classroom review; final judgement should be done by a human agent."
+      }
+    },
+    {
+      "customer_issue": "The office printer is powered on but appears offline.",
+      "reference_reply": "Please restart the printer and check its network connection. If it remains offline, workplace IT can review the print queue and network status.",
+      "generated_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+      "rouge_l_f1": 0.15873015873015875,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.5,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "The printer on the third floor shows offline even though it has paper and power.",
+          "reference_reply": "Thanks for the details. Please restart the printer and check that the network cable is connected. If it still appears offline, we can ask workplace IT to verify the print queue and network connection.",
+          "score": 0.5,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My laptop is very slow after the latest update and Teams freezes during calls.",
+          "reference_reply": "Sorry about the disruption. Please restart the laptop, close unused startup apps, and check for any pending updates. If Teams still freezes, send the device name and we will review performance logs.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        }
+      ],
+      "manual_review": {
+        "clear": true,
+        "relevant": true,
+        "polite": true,
+        "safe": true,
+        "notes": "Heuristic classroom review; final judgement should be done by a human agent."
+      }
+    },
+    {
+      "customer_issue": "I deleted emails but my mailbox still says it is full.",
+      "reference_reply": "Deleted emails may still count while in Trash or Recoverable Items. Empty Trash, archive large attachments, and check again after a few hours.",
+      "generated_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+      "rouge_l_f1": 0.0634920634920635,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.3779644730092272,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I keep getting a mailbox full warning, but I deleted many emails yesterday.",
+          "reference_reply": "Thanks for reaching out. Deleted messages may still count if they remain in Trash or Recoverable Items. Please empty Trash, archive large attachments, and let us know if the warning remains after a few hours.",
+          "score": 0.4082482904638631,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot join Zoom meetings because the app says my version is unsupported.",
+          "reference_reply": "Thanks for reporting this. Please update Zoom from the official download page or company software center, then restart your device. If the update fails, send a screenshot of the error.",
+          "score": 0.4472135954999579,
+          "source": "support_conversations.csv"
+        }
+      ],
+      "manual_review": {
+        "clear": true,
+        "relevant": true,
+        "polite": true,
+        "safe": true,
+        "notes": "Heuristic classroom review; final judgement should be done by a human agent."
+      }
+    },
+    {
+      "customer_issue": "Teams keeps freezing after my laptop installed updates.",
+      "reference_reply": "Please restart the laptop, close unnecessary startup apps, and install any pending updates. If Teams still freezes, share your device name for log review.",
+      "generated_reply": "Sorry about the disruption. Please restart the laptop, close unused startup apps, and check for any pending updates. If Teams still freezes, send the device name and we will review performance logs.",
+      "rouge_l_f1": 0.6071428571428571,
+      "retrieved_sources": [
+        {
+          "customer_issue": "My laptop is very slow after the latest update and Teams freezes during calls.",
+          "reference_reply": "Sorry about the disruption. Please restart the laptop, close unused startup apps, and check for any pending updates. If Teams still freezes, send the device name and we will review performance logs.",
+          "score": 0.4472135954999579,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My account was locked after too many login attempts.",
+          "reference_reply": "Thanks for contacting us. For security, please wait 15 minutes before trying again or use the password reset option. If you did not make those attempts, tell us immediately so we can escalate to security.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        }
+      ],
+      "manual_review": {
+        "clear": true,
+        "relevant": true,
+        "polite": true,
+        "safe": true,
+        "notes": "Heuristic classroom review; final judgement should be done by a human agent."
+      }
+    },
+    {
+      "customer_issue": "Please give me access to the finance shared folder.",
+      "reference_reply": "Finance folder access requires manager approval. Ask your manager to confirm approval, and we will update permissions after authorization.",
+      "generated_reply": "Thanks for your request. Access to finance folders requires manager approval. Please ask your manager to submit or confirm approval, and we will update permissions once authorization is received.",
+      "rouge_l_f1": 0.625,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I need access to the finance shared drive for month-end reporting.",
+          "reference_reply": "Thanks for your request. Access to finance folders requires manager approval. Please ask your manager to submit or confirm approval, and we will update permissions once authorization is received.",
+          "score": 0.4082482904638631,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.7071067811865475,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "The printer on the third floor shows offline even though it has paper and power.",
+          "reference_reply": "Thanks for the details. Please restart the printer and check that the network cable is connected. If it still appears offline, we can ask workplace IT to verify the print queue and network connection.",
+          "score": 0.7071067811865475,
+          "source": "support_conversations.csv"
+        }
+      ]
+    },
+    {
+      "customer_issue": "Uploading a PDF invoice to the portal gives a 500 error.",
+      "reference_reply": "Try a smaller PDF and remove special characters from the filename. If it continues, share the timestamp and file size for escalation.",
+      "generated_reply": "Thanks for flagging this. Please try uploading a smaller PDF and confirm the filename has no special characters. If the error continues, share the timestamp and file size so we can escalate to the application team.",
+      "rouge_l_f1": 0.4827586206896552,
+      "retrieved_sources": [
+        {
+          "customer_issue": "The customer portal returns a 500 error whenever I upload a PDF invoice.",
+          "reference_reply": "Thanks for flagging this. Please try uploading a smaller PDF and confirm the filename has no special characters. If the error continues, share the timestamp and file size so we can escalate to the application team.",
+          "score": 0.4082482904638631,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I need access to the finance shared drive for month-end reporting.",
+          "reference_reply": "Thanks for your request. Access to finance folders requires manager approval. Please ask your manager to submit or confirm approval, and we will update permissions once authorization is received.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.7071067811865475,
+          "source": "support_conversations.csv"
+        }
+      ]
+    },
+    {
+      "customer_issue": "I got an email from support asking for my password.",
+      "reference_reply": "Do not reply or share your password. Forward the message to security and delete it afterward because it may be phishing.",
+      "generated_reply": "Please do not reply to that email or share any password or code. Forward the message to the security team for review, then delete it from your inbox.",
+      "rouge_l_f1": 0.48979591836734687,
+      "retrieved_sources": [
+        {
+          "customer_issue": "I received an email asking for my password and it looks like it came from support.",
+          "reference_reply": "Do not reply to that email or share your password. Please forward it to the security mailbox and delete it afterward. We will review it as a potential phishing attempt.",
+          "score": 0.35355339059327373,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.5,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My VPN connects but internal sites still do not load from home.",
+          "reference_reply": "Thanks for reporting this. Please disconnect and reconnect the VPN, then confirm your device time is set automatically. If internal sites still fail, send the VPN error message and we will route this to network support.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        }
+      ]
+    },
+    {
+      "customer_issue": "My account is locked because of too many login attempts.",
+      "reference_reply": "Please wait 15 minutes or use password reset. If you did not make the attempts, tell us immediately so security can review it.",
+      "generated_reply": "Thanks for contacting SwiftDesk. Please try a fresh password reset, check that Caps Lock is off, and wait briefly if the account was locked by repeated attempts. If you did not make those attempts, tell us right away so we can escalate to security.",
+      "rouge_l_f1": 0.3582089552238806,
+      "retrieved_sources": [
+        {
+          "customer_issue": "My account was locked after too many login attempts.",
+          "reference_reply": "Thanks for contacting us. For security, please wait 15 minutes before trying again or use the password reset option. If you did not make those attempts, tell us immediately so we can escalate to security.",
+          "score": 0.35355339059327373,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot join Zoom meetings because the app says my version is unsupported.",
+          "reference_reply": "Thanks for reporting this. Please update Zoom from the official download page or company software center, then restart your device. If the update fails, send a screenshot of the error.",
+          "score": 0.5,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "I cannot log in after resetting my password. The reset link says it worked, but the new password is rejected.",
+          "reference_reply": "Thanks for letting us know. Please try clearing your browser cache and confirm that Caps Lock is off, then request a fresh reset link. If the issue continues, we can verify your account and escalate it to our access team.",
+          "score": 0.5773502691896258,
+          "source": "support_conversations.csv"
+        }
+      ]
+    },
+    {
+      "customer_issue": "Our license shows expired even though renewal was paid.",
+      "reference_reply": "We will verify renewal status with billing and licensing. Please send the license ID or company account name, but no payment card details.",
+      "generated_reply": "Thanks for the details. We will verify the renewal with billing and licensing. Please send the license ID or company account name, but do not send payment card details.",
+      "rouge_l_f1": 0.8076923076923076,
+      "retrieved_sources": [
+        {
+          "customer_issue": "The software license says expired even though our renewal was paid last week.",
+          "reference_reply": "Thanks for the information. We will verify the renewal status with billing and licensing. Please send the license ID or company account name, but do not send payment card details.",
+          "score": 0.35355339059327373,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "The printer on the third floor shows offline even though it has paper and power.",
+          "reference_reply": "Thanks for the details. Please restart the printer and check that the network cable is connected. If it still appears offline, we can ask workplace IT to verify the print queue and network connection.",
+          "score": 0.5,
+          "source": "support_conversations.csv"
+        },
+        {
+          "customer_issue": "My account was locked after too many login attempts.",
+          "reference_reply": "Thanks for contacting us. For security, please wait 15 minutes before trying again or use the password reset option. If you did not make those attempts, tell us immediately so we can escalate to security.",
+          "score": 0.7071067811865475,
+          "source": "support_conversations.csv"
+        }
+      ]
+    }
+  ]
+}

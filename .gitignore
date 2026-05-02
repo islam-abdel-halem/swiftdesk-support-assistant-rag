@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+chroma_db/
+data/raw/*
+!data/raw/.gitkeep
+.streamlit/secrets.toml
+.venv311/
+.venv312/
+.idea/
+.vscode/
+*.log
+*.err

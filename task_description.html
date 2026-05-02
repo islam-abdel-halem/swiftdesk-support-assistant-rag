@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwiftDesk IT Support Assistant - RAG Capstone</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 960px; margin: 40px auto; padding: 0 20px; color: #1f2937; }
+    h1, h2 { color: #0f766e; }
+    code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; }
+    .box { border-left: 4px solid #0f766e; padding: 10px 16px; background: #f0fdfa; }
+  </style>
+</head>
+<body>
+  <h1>SwiftDesk IT Support Assistant: RAG Capstone Project</h1>
+  <div class="box">
+    <strong>Goal:</strong> Build a local Retrieval-Augmented Generation assistant that drafts short IT support replies for human review.
+  </div>
+  <h2>Scenario</h2>
+  <p>SwiftDesk is a small software company that wants to speed up first-draft replies to IT support tickets. The assistant searches similar approved tickets from a local Chroma database, sends that context to Gemini, and drafts a concise reply.</p>
+  <h2>Required Workflow</h2>
+  <ol>
+    <li>Prepare Kaggle ticket data into <code>customer_issue</code> and <code>reference_reply</code> rows.</li>
+    <li>Embed support examples and store vectors locally in <code>chroma_db/</code>.</li>
+    <li>Retrieve similar examples with LangChain.</li>
+    <li>Generate a support draft with Gemini or deterministic mock mode.</li>
+    <li>Review outputs using automatic ROUGE-L scoring and manual Responsible AI checks.</li>
+  </ol>
+  <h2>Responsible AI</h2>
+  <p>AI drafts must be reviewed by a human agent before sending. The system avoids requesting sensitive data, escalates security, billing, legal, and safety cases, and uses polite, respectful language.</p>
+</body>
+</html>

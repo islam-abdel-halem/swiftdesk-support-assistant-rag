@@ -1,0 +1,42 @@
+[
+  {
+    "customer_issue": "I cannot log in after resetting my password. The new password is still rejected.",
+    "reference_reply": "Please clear your browser cache, check Caps Lock, and request a fresh password reset link. If it continues, we can verify your account and escalate to access support."
+  },
+  {
+    "customer_issue": "My VPN says connected but I cannot open internal company pages.",
+    "reference_reply": "Please reconnect the VPN and check that your device time is automatic. If the pages still fail, send the VPN error message so network support can investigate."
+  },
+  {
+    "customer_issue": "The office printer is powered on but appears offline.",
+    "reference_reply": "Please restart the printer and check its network connection. If it remains offline, workplace IT can review the print queue and network status."
+  },
+  {
+    "customer_issue": "I deleted emails but my mailbox still says it is full.",
+    "reference_reply": "Deleted emails may still count while in Trash or Recoverable Items. Empty Trash, archive large attachments, and check again after a few hours."
+  },
+  {
+    "customer_issue": "Teams keeps freezing after my laptop installed updates.",
+    "reference_reply": "Please restart the laptop, close unnecessary startup apps, and install any pending updates. If Teams still freezes, share your device name for log review."
+  },
+  {
+    "customer_issue": "Please give me access to the finance shared folder.",
+    "reference_reply": "Finance folder access requires manager approval. Ask your manager to confirm approval, and we will update permissions after authorization."
+  },
+  {
+    "customer_issue": "Uploading a PDF invoice to the portal gives a 500 error.",
+    "reference_reply": "Try a smaller PDF and remove special characters from the filename. If it continues, share the timestamp and file size for escalation."
+  },
+  {
+    "customer_issue": "I got an email from support asking for my password.",
+    "reference_reply": "Do not reply or share your password. Forward the message to security and delete it afterward because it may be phishing."
+  },
+  {
+    "customer_issue": "My account is locked because of too many login attempts.",
+    "reference_reply": "Please wait 15 minutes or use password reset. If you did not make the attempts, tell us immediately so security can review it."
+  },
+  {
+    "customer_issue": "Our license shows expired even though renewal was paid.",
+    "reference_reply": "We will verify renewal status with billing and licensing. Please send the license ID or company account name, but no payment card details."
+  }
+]
